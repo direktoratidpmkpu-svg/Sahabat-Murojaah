@@ -1,0 +1,6 @@
+{
+  "name": "Al-Qur'an Play",
+  "description": "Media interaktif murojaah surat Al-Qur'an pada halaman Mushaf untuk memperkuat hafalan letak ayat, lengkap 30 Juz dengan mode Tebak Ayat, Tebak Arti, dan Tebak Murottal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

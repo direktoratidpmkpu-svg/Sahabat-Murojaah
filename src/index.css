@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-quran: "Amiri Quran", "Scheherazade New", "Traditional Arabic", serif;
+  --font-quran-uthmani: "Amiri Quran", "Scheherazade New", "Traditional Arabic", serif;
+  --font-quran-indopak: "Lateef", "Scheherazade New", "Traditional Arabic", serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    min-height: 100%;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-quran,
+.font-quran-uthmani {
+  font-family: var(--font-quran-uthmani);
+}
+
+.font-quran-indopak {
+  font-family: var(--font-quran-indopak);
+  font-weight: 600;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Mushaf warm paper lines (light) & tranquil night parchment (dark) */
+.mushaf-ruled-surface {
+  background-color: #fdfbf2;
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 1px),
+    rgba(196, 184, 152, 0.32) 100%
+  );
+}
+
+.dark .mushaf-ruled-surface {
+  background-color: #132018;
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 1px),
+    rgba(154, 186, 158, 0.14) 100%
+  );
+}
+
+/* Indo-Pak Mushaf crisp ivory sheet with classic ruled lines */
+.mushaf-indopak-surface {
+  background-color: #fffef9;
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 1px),
+    rgba(143, 174, 138, 0.34) 100%
+  );
+}
+
+.dark .mushaf-indopak-surface {
+  background-color: #111f17;
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 1px),
+    rgba(181, 165, 114, 0.16) 100%
+  );
+}
+
+@keyframes slotPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(245, 166, 35, 0.45);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 6px rgba(245, 166, 35, 0);
+  }
+}
+
+@keyframes shakeWrong {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes wordPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(4px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.04) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-slot-pulse {
+  animation: slotPulse 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-shake-wrong {
+  animation: shakeWrong 280ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-word-pop {
+  animation: wordPop 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slot-pulse,
+  .animate-shake-wrong,
+  .animate-word-pop {
+    animation: none;
+  }
+}

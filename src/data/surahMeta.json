@@ -1,0 +1,800 @@
+[
+  {
+    "number": 1,
+    "nameArabic": "سُورَةُ ٱلْفَاتِحَةِ",
+    "nameLatin": "Al-Faatiha",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 7
+  },
+  {
+    "number": 2,
+    "nameArabic": "سُورَةُ البَقَرَةِ",
+    "nameLatin": "Al-Baqara",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 286
+  },
+  {
+    "number": 3,
+    "nameArabic": "سُورَةُ آلِ عِمۡرَانَ",
+    "nameLatin": "Aal-i-Imraan",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 200
+  },
+  {
+    "number": 4,
+    "nameArabic": "سُورَةُ النِّسَاءِ",
+    "nameLatin": "An-Nisaa",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 176
+  },
+  {
+    "number": 5,
+    "nameArabic": "سُورَةُ المَائـِدَةِ",
+    "nameLatin": "Al-Maaida",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 120
+  },
+  {
+    "number": 6,
+    "nameArabic": "سُورَةُ الأَنۡعَامِ",
+    "nameLatin": "Al-An'aam",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 165
+  },
+  {
+    "number": 7,
+    "nameArabic": "سُورَةُ الأَعۡرَافِ",
+    "nameLatin": "Al-A'raaf",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 206
+  },
+  {
+    "number": 8,
+    "nameArabic": "سُورَةُ الأَنفَالِ",
+    "nameLatin": "Al-Anfaal",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 75
+  },
+  {
+    "number": 9,
+    "nameArabic": "سُورَةُ التَّوۡبَةِ",
+    "nameLatin": "At-Tawba",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 129
+  },
+  {
+    "number": 10,
+    "nameArabic": "سُورَةُ يُونُسَ",
+    "nameLatin": "Yunus",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 109
+  },
+  {
+    "number": 11,
+    "nameArabic": "سُورَةُ هُودٍ",
+    "nameLatin": "Hud",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 123
+  },
+  {
+    "number": 12,
+    "nameArabic": "سُورَةُ يُوسُفَ",
+    "nameLatin": "Yusuf",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 111
+  },
+  {
+    "number": 13,
+    "nameArabic": "سُورَةُ الرَّعۡدِ",
+    "nameLatin": "Ar-Ra'd",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 43
+  },
+  {
+    "number": 14,
+    "nameArabic": "سُورَةُ إِبۡرَاهِيمَ",
+    "nameLatin": "Ibrahim",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 52
+  },
+  {
+    "number": 15,
+    "nameArabic": "سُورَةُ الحِجۡرِ",
+    "nameLatin": "Al-Hijr",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 99
+  },
+  {
+    "number": 16,
+    "nameArabic": "سُورَةُ النَّحۡلِ",
+    "nameLatin": "An-Nahl",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 128
+  },
+  {
+    "number": 17,
+    "nameArabic": "سُورَةُ الإِسۡرَاءِ",
+    "nameLatin": "Al-Israa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 111
+  },
+  {
+    "number": 18,
+    "nameArabic": "سُورَةُ الكَهۡفِ",
+    "nameLatin": "Al-Kahf",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 110
+  },
+  {
+    "number": 19,
+    "nameArabic": "سُورَةُ مَرۡيَمَ",
+    "nameLatin": "Maryam",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 98
+  },
+  {
+    "number": 20,
+    "nameArabic": "سُورَةُ طه",
+    "nameLatin": "Taa-Haa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 135
+  },
+  {
+    "number": 21,
+    "nameArabic": "سُورَةُ الأَنبِيَاءِ",
+    "nameLatin": "Al-Anbiyaa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 112
+  },
+  {
+    "number": 22,
+    "nameArabic": "سُورَةُ الحَجِّ",
+    "nameLatin": "Al-Hajj",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 78
+  },
+  {
+    "number": 23,
+    "nameArabic": "سُورَةُ المُؤۡمِنُونَ",
+    "nameLatin": "Al-Muminoon",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 118
+  },
+  {
+    "number": 24,
+    "nameArabic": "سُورَةُ النُّورِ",
+    "nameLatin": "An-Noor",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 64
+  },
+  {
+    "number": 25,
+    "nameArabic": "سُورَةُ الفُرۡقَانِ",
+    "nameLatin": "Al-Furqaan",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 77
+  },
+  {
+    "number": 26,
+    "nameArabic": "سُورَةُ الشُّعَرَاءِ",
+    "nameLatin": "Ash-Shu'araa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 227
+  },
+  {
+    "number": 27,
+    "nameArabic": "سُورَةُ النَّمۡلِ",
+    "nameLatin": "An-Naml",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 93
+  },
+  {
+    "number": 28,
+    "nameArabic": "سُورَةُ القَصَصِ",
+    "nameLatin": "Al-Qasas",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 88
+  },
+  {
+    "number": 29,
+    "nameArabic": "سُورَةُ العَنكَبُوتِ",
+    "nameLatin": "Al-Ankaboot",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 69
+  },
+  {
+    "number": 30,
+    "nameArabic": "سُورَةُ الرُّومِ",
+    "nameLatin": "Ar-Room",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 60
+  },
+  {
+    "number": 31,
+    "nameArabic": "سُورَةُ لُقۡمَانَ",
+    "nameLatin": "Luqman",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 34
+  },
+  {
+    "number": 32,
+    "nameArabic": "سُورَةُ السَّجۡدَةِ",
+    "nameLatin": "As-Sajda",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 30
+  },
+  {
+    "number": 33,
+    "nameArabic": "سُورَةُ الأَحۡزَابِ",
+    "nameLatin": "Al-Ahzaab",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 73
+  },
+  {
+    "number": 34,
+    "nameArabic": "سُورَةُ سَبَإٍ",
+    "nameLatin": "Saba",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 54
+  },
+  {
+    "number": 35,
+    "nameArabic": "سُورَةُ فَاطِرٍ",
+    "nameLatin": "Faatir",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 45
+  },
+  {
+    "number": 36,
+    "nameArabic": "سُورَةُ يسٓ",
+    "nameLatin": "Yaseen",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 83
+  },
+  {
+    "number": 37,
+    "nameArabic": "سُورَةُ الصَّافَّاتِ",
+    "nameLatin": "As-Saaffaat",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 182
+  },
+  {
+    "number": 38,
+    "nameArabic": "سُورَةُ صٓ",
+    "nameLatin": "Saad",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 88
+  },
+  {
+    "number": 39,
+    "nameArabic": "سُورَةُ الزُّمَرِ",
+    "nameLatin": "Az-Zumar",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 75
+  },
+  {
+    "number": 40,
+    "nameArabic": "سُورَةُ غَافِرٍ",
+    "nameLatin": "Ghafir",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 85
+  },
+  {
+    "number": 41,
+    "nameArabic": "سُورَةُ فُصِّلَتۡ",
+    "nameLatin": "Fussilat",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 54
+  },
+  {
+    "number": 42,
+    "nameArabic": "سُورَةُ الشُّورَىٰ",
+    "nameLatin": "Ash-Shura",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 53
+  },
+  {
+    "number": 43,
+    "nameArabic": "سُورَةُ الزُّخۡرُفِ",
+    "nameLatin": "Az-Zukhruf",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 89
+  },
+  {
+    "number": 44,
+    "nameArabic": "سُورَةُ الدُّخَانِ",
+    "nameLatin": "Ad-Dukhaan",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 59
+  },
+  {
+    "number": 45,
+    "nameArabic": "سُورَةُ الجَاثِيَةِ",
+    "nameLatin": "Al-Jaathiya",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 37
+  },
+  {
+    "number": 46,
+    "nameArabic": "سُورَةُ الأَحۡقَافِ",
+    "nameLatin": "Al-Ahqaf",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 35
+  },
+  {
+    "number": 47,
+    "nameArabic": "سُورَةُ مُحَمَّدٍ",
+    "nameLatin": "Muhammad",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 38
+  },
+  {
+    "number": 48,
+    "nameArabic": "سُورَةُ الفَتۡحِ",
+    "nameLatin": "Al-Fath",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 29
+  },
+  {
+    "number": 49,
+    "nameArabic": "سُورَةُ الحُجُرَاتِ",
+    "nameLatin": "Al-Hujuraat",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 18
+  },
+  {
+    "number": 50,
+    "nameArabic": "سُورَةُ قٓ",
+    "nameLatin": "Qaaf",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 45
+  },
+  {
+    "number": 51,
+    "nameArabic": "سُورَةُ الذَّارِيَاتِ",
+    "nameLatin": "Adh-Dhaariyat",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 60
+  },
+  {
+    "number": 52,
+    "nameArabic": "سُورَةُ الطُّورِ",
+    "nameLatin": "At-Tur",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 49
+  },
+  {
+    "number": 53,
+    "nameArabic": "سُورَةُ النَّجۡمِ",
+    "nameLatin": "An-Najm",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 62
+  },
+  {
+    "number": 54,
+    "nameArabic": "سُورَةُ القَمَرِ",
+    "nameLatin": "Al-Qamar",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 55
+  },
+  {
+    "number": 55,
+    "nameArabic": "سُورَةُ الرَّحۡمَٰن",
+    "nameLatin": "Ar-Rahmaan",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 78
+  },
+  {
+    "number": 56,
+    "nameArabic": "سُورَةُ الوَاقِعَةِ",
+    "nameLatin": "Al-Waaqia",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 96
+  },
+  {
+    "number": 57,
+    "nameArabic": "سُورَةُ الحَدِيدِ",
+    "nameLatin": "Al-Hadid",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 29
+  },
+  {
+    "number": 58,
+    "nameArabic": "سُورَةُ المُجَادلَةِ",
+    "nameLatin": "Al-Mujaadila",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 22
+  },
+  {
+    "number": 59,
+    "nameArabic": "سُورَةُ الحَشۡرِ",
+    "nameLatin": "Al-Hashr",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 24
+  },
+  {
+    "number": 60,
+    "nameArabic": "سُورَةُ المُمۡتَحنَةِ",
+    "nameLatin": "Al-Mumtahana",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 13
+  },
+  {
+    "number": 61,
+    "nameArabic": "سُورَةُ الصَّفِّ",
+    "nameLatin": "As-Saff",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 14
+  },
+  {
+    "number": 62,
+    "nameArabic": "سُورَةُ الجُمُعَةِ",
+    "nameLatin": "Al-Jumu'a",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 11
+  },
+  {
+    "number": 63,
+    "nameArabic": "سُورَةُ المُنَافِقُونَ",
+    "nameLatin": "Al-Munaafiqoon",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 11
+  },
+  {
+    "number": 64,
+    "nameArabic": "سُورَةُ التَّغَابُنِ",
+    "nameLatin": "At-Taghaabun",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 18
+  },
+  {
+    "number": 65,
+    "nameArabic": "سُورَةُ الطَّلَاقِ",
+    "nameLatin": "At-Talaaq",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 12
+  },
+  {
+    "number": 66,
+    "nameArabic": "سُورَةُ التَّحۡرِيمِ",
+    "nameLatin": "At-Tahrim",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 12
+  },
+  {
+    "number": 67,
+    "nameArabic": "سُورَةُ المُلۡكِ",
+    "nameLatin": "Al-Mulk",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 30
+  },
+  {
+    "number": 68,
+    "nameArabic": "سُورَةُ القَلَمِ",
+    "nameLatin": "Al-Qalam",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 52
+  },
+  {
+    "number": 69,
+    "nameArabic": "سُورَةُ الحَاقَّةِ",
+    "nameLatin": "Al-Haaqqa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 52
+  },
+  {
+    "number": 70,
+    "nameArabic": "سُورَةُ المَعَارِجِ",
+    "nameLatin": "Al-Ma'aarij",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 44
+  },
+  {
+    "number": 71,
+    "nameArabic": "سُورَةُ نُوحٍ",
+    "nameLatin": "Nooh",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 28
+  },
+  {
+    "number": 72,
+    "nameArabic": "سُورَةُ الجِنِّ",
+    "nameLatin": "Al-Jinn",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 28
+  },
+  {
+    "number": 73,
+    "nameArabic": "سُورَةُ المُزَّمِّلِ",
+    "nameLatin": "Al-Muzzammil",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 20
+  },
+  {
+    "number": 74,
+    "nameArabic": "سُورَةُ المُدَّثِّرِ",
+    "nameLatin": "Al-Muddaththir",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 56
+  },
+  {
+    "number": 75,
+    "nameArabic": "سُورَةُ القِيَامَةِ",
+    "nameLatin": "Al-Qiyaama",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 40
+  },
+  {
+    "number": 76,
+    "nameArabic": "سُورَةُ الإِنسَانِ",
+    "nameLatin": "Al-Insaan",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 31
+  },
+  {
+    "number": 77,
+    "nameArabic": "سُورَةُ المُرۡسَلَاتِ",
+    "nameLatin": "Al-Mursalaat",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 50
+  },
+  {
+    "number": 78,
+    "nameArabic": "سُورَةُ النَّبَإِ",
+    "nameLatin": "An-Naba",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 40
+  },
+  {
+    "number": 79,
+    "nameArabic": "سُورَةُ النَّازِعَاتِ",
+    "nameLatin": "An-Naazi'aat",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 46
+  },
+  {
+    "number": 80,
+    "nameArabic": "سُورَةُ عَبَسَ",
+    "nameLatin": "Abasa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 42
+  },
+  {
+    "number": 81,
+    "nameArabic": "سُورَةُ التَّكۡوِيرِ",
+    "nameLatin": "At-Takwir",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 29
+  },
+  {
+    "number": 82,
+    "nameArabic": "سُورَةُ الانفِطَارِ",
+    "nameLatin": "Al-Infitaar",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 19
+  },
+  {
+    "number": 83,
+    "nameArabic": "سُورَةُ المُطَفِّفِينَ",
+    "nameLatin": "Al-Mutaffifin",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 36
+  },
+  {
+    "number": 84,
+    "nameArabic": "سُورَةُ الانشِقَاقِ",
+    "nameLatin": "Al-Inshiqaaq",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 25
+  },
+  {
+    "number": 85,
+    "nameArabic": "سُورَةُ البُرُوجِ",
+    "nameLatin": "Al-Burooj",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 22
+  },
+  {
+    "number": 86,
+    "nameArabic": "سُورَةُ الطَّارِقِ",
+    "nameLatin": "At-Taariq",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 17
+  },
+  {
+    "number": 87,
+    "nameArabic": "سُورَةُ الأَعۡلَىٰ",
+    "nameLatin": "Al-A'laa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 19
+  },
+  {
+    "number": 88,
+    "nameArabic": "سُورَةُ الغَاشِيَةِ",
+    "nameLatin": "Al-Ghaashiya",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 26
+  },
+  {
+    "number": 89,
+    "nameArabic": "سُورَةُ الفَجۡرِ",
+    "nameLatin": "Al-Fajr",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 30
+  },
+  {
+    "number": 90,
+    "nameArabic": "سُورَةُ البَلَدِ",
+    "nameLatin": "Al-Balad",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 20
+  },
+  {
+    "number": 91,
+    "nameArabic": "سُورَةُ الشَّمۡسِ",
+    "nameLatin": "Ash-Shams",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 15
+  },
+  {
+    "number": 92,
+    "nameArabic": "سُورَةُ اللَّيۡلِ",
+    "nameLatin": "Al-Lail",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 21
+  },
+  {
+    "number": 93,
+    "nameArabic": "سُورَةُ الضُّحَىٰ",
+    "nameLatin": "Ad-Dhuhaa",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 11
+  },
+  {
+    "number": 94,
+    "nameArabic": "سُورَةُ الشَّرۡحِ",
+    "nameLatin": "Ash-Sharh",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 8
+  },
+  {
+    "number": 95,
+    "nameArabic": "سُورَةُ التِّينِ",
+    "nameLatin": "At-Tin",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 8
+  },
+  {
+    "number": 96,
+    "nameArabic": "سُورَةُ العَلَقِ",
+    "nameLatin": "Al-Alaq",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 19
+  },
+  {
+    "number": 97,
+    "nameArabic": "سُورَةُ القَدۡرِ",
+    "nameLatin": "Al-Qadr",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 5
+  },
+  {
+    "number": 98,
+    "nameArabic": "سُورَةُ البَيِّنَةِ",
+    "nameLatin": "Al-Bayyina",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 8
+  },
+  {
+    "number": 99,
+    "nameArabic": "سُورَةُ الزَّلۡزَلَةِ",
+    "nameLatin": "Az-Zalzala",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 8
+  },
+  {
+    "number": 100,
+    "nameArabic": "سُورَةُ العَادِيَاتِ",
+    "nameLatin": "Al-Aadiyaat",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 11
+  },
+  {
+    "number": 101,
+    "nameArabic": "سُورَةُ القَارِعَةِ",
+    "nameLatin": "Al-Qaari'a",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 11
+  },
+  {
+    "number": 102,
+    "nameArabic": "سُورَةُ التَّكَاثُرِ",
+    "nameLatin": "At-Takaathur",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 8
+  },
+  {
+    "number": 103,
+    "nameArabic": "سُورَةُ العَصۡرِ",
+    "nameLatin": "Al-Asr",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 3
+  },
+  {
+    "number": 104,
+    "nameArabic": "سُورَةُ الهُمَزَةِ",
+    "nameLatin": "Al-Humaza",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 9
+  },
+  {
+    "number": 105,
+    "nameArabic": "سُورَةُ الفِيلِ",
+    "nameLatin": "Al-Fil",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 5
+  },
+  {
+    "number": 106,
+    "nameArabic": "سُورَةُ قُرَيۡشٍ",
+    "nameLatin": "Quraish",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 4
+  },
+  {
+    "number": 107,
+    "nameArabic": "سُورَةُ المَاعُونِ",
+    "nameLatin": "Al-Maa'un",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 7
+  },
+  {
+    "number": 108,
+    "nameArabic": "سُورَةُ الكَوۡثَرِ",
+    "nameLatin": "Al-Kawthar",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 3
+  },
+  {
+    "number": 109,
+    "nameArabic": "سُورَةُ الكَافِرُونَ",
+    "nameLatin": "Al-Kaafiroon",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 6
+  },
+  {
+    "number": 110,
+    "nameArabic": "سُورَةُ النَّصۡرِ",
+    "nameLatin": "An-Nasr",
+    "revelationType": "Madaniyah",
+    "numberOfAyahs": 3
+  },
+  {
+    "number": 111,
+    "nameArabic": "سُورَةُ المَسَدِ",
+    "nameLatin": "Al-Masad",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 5
+  },
+  {
+    "number": 112,
+    "nameArabic": "سُورَةُ الإِخۡلَاصِ",
+    "nameLatin": "Al-Ikhlaas",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 4
+  },
+  {
+    "number": 113,
+    "nameArabic": "سُورَةُ الفَلَقِ",
+    "nameLatin": "Al-Falaq",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 5
+  },
+  {
+    "number": 114,
+    "nameArabic": "سُورَةُ النَّاسِ",
+    "nameLatin": "An-Naas",
+    "revelationType": "Makkiyah",
+    "numberOfAyahs": 6
+  }
+]
