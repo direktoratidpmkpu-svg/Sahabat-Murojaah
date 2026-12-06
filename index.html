@@ -28,6 +28,21 @@
       href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Lateef:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var KEY = "app_visit_counted_v1";
+          if (sessionStorage.getItem(KEY)) return;
+          sessionStorage.setItem(KEY, "1");
+          var WEB_APP_URL =
+            "https://script.google.com/macros/s/AKfycbyooDjsVU98ZGpIg9f91ufp1fdvtdMujiQsMsVNBpZjCoeJBe-Imyrb0BV877tgAF8/exec";
+          fetch(WEB_APP_URL + "?t=" + Date.now(), {
+            mode: "no-cors",
+            keepalive: true,
+          }).catch(() => {});
+        } catch (_) {}
+      })();
+    </script>
   </head>
   <body class="bg-[#E8F4F8] text-[#1A2B22] antialiased selection:bg-[#D7F0C4] selection:text-[#1A2B22]">
     <div id="root"></div>
